@@ -1,0 +1,44 @@
+[global]
+monitor = 1
+origin = top-right
+width = 400
+offset = 15x48
+
+# Progress bar disabled
+progress_bar = false
+progress_bar_min_width = 0
+progress_bar_max_width = 0
+progress_bar_corner_radius = 0
+progress_bar_frame_width = 0
+
+padding = 10
+horizontal_padding = 10
+frame_width = 0   # disables the border
+gap_size = 3
+font = "Iosevka Nerd Font 11"
+
+# Sleek dark mode colors
+background = "#282828"
+foreground = "#d4be98"
+icon_path = ""   # disables icon warnings
+
+[urgency_low]
+background = "#282828"
+foreground = "#d4be98"
+frame_color = "#1a1b26"
+highlight = "#d8a657"
+format = "%s\n%b"
+
+[urgency_normal]
+background = "#282828"
+foreground = "#d8a657"
+frame_color = "#1a1b26"
+highlight = "#d3869b"
+format = "%s\n%b"
+
+[urgency_critical]
+background = "#ea6962"
+foreground = "#d4be98"
+frame_color = "#1a1b26"
+highlight = "#d8a657"
+format = "%s\n%b"

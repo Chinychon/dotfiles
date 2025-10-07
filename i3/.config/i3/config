@@ -1,0 +1,51 @@
+include $HOME/.config/i3/workspaces.conf
+include $HOME/.config/i3/startup.conf
+include $HOME/.config/i3/remap.conf
+# I haven't really changed this, I downloaded it from someone else's dotfiles but I don't think it's being used
+include $HOME/.config/i3/rose-pine.conf
+
+# set monitors
+set $pm DP-0
+set $sm HDMI-0
+
+# remove title bar on window
+default_border pixel 1
+default_floating_border normal
+
+# Set super key
+set $mod Mod4
+
+# font 
+font pango:monoscape 10
+
+# move tiling windows via drag & drop by left-clicking into the title bar,
+# or left-clicking anywhere into the window while holding the floating modifier.
+tiling_drag modifier titlebar
+
+# focus when hovering through container
+focus_follows_mouse yes 
+
+# add gaps
+gaps inner 10
+gaps top 37
+# workspace 1 gaps left 400
+
+# floating windows
+for_window [class="steam" title="Friends List"] floating enabled
+for_window [class="steam" title="Steam Settings"] floating enabled
+for_window [class="gnome-calculator"] floating enabled
+for_window [class="Display-im6.q16"] floating enabled
+for_window [class="feh"] floating enabled
+for_window [class="Totem"] floating enabled
+for_window [class="Gpick"] floating enabled
+for_window [class="Pavucontrol"] floating enabled
+for_window [class="Emulator"] floating enabled
+for_window [class="copyq"] floating enabled
+for_window [class="org.gnome.clocks"] floating enabled
+for_window [class="Blueman-manager"] floating enabled
+for_window [class="PacketTracer"] floating enabled
+for_window [class="pavucontrol"] floating enabled
+
+for_window [class="Nemo"] floating enabled
+for_window [class="Nemo"] resize set 1200 1000
+for_window [class="Nemo"] move position center

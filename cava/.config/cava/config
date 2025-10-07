@@ -1,0 +1,9 @@
+[color]
+gradient = 1
+gradient_count = 6
+gradient_color_1 = '#7daea3'  # Blue
+gradient_color_2 = '#89b482'  # Cyan
+gradient_color_3 = '#a9b665'  # Green
+gradient_color_4 = '#d8a657'  # Yellow
+gradient_color_5 = '#e78a4e'  # Orange
+gradient_color_6 = '#ea6962'  # Red

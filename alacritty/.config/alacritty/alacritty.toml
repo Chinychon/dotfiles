@@ -1,0 +1,21 @@
+# ~/.config/alacritty/alacritty.toml
+import = ["~/.config/alacritty/themes/themes/gruvbox_material_medium_dark.toml"]
+
+[window]
+padding = { x = 15, y = 15 }
+decorations = "Full"
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[font]
+size = 11
+# normal = { family = "monospace", style = "Regular" }
+# normal = { family = "MesloLGS Nerd Font", style = "Mono" }
+normal = { family = "Iosevka Nerd Font", style = "Mono" }
+bold = { style = "Bold" }
+italic = { style = "Regular" }
+bold_italic = { style = "Bold" }
+offset = { x = 0 }
+
