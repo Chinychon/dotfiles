@@ -6,6 +6,21 @@ A comprehensive collection of configuration files for a Linux desktop environmen
 
 Made by [Chinychon](https://github.com/Chinychon)
 
+## 🖼️ Gallery
+
+Here are some screenshots showcasing the setup in action:
+
+### Main Desktop View
+![Main Desktop View](images/rice.png)
+
+### Additional Views
+![Rice Screenshot 2](images/rice2.png)
+![Rice Screenshot 3](images/rice3.png)
+![Rice Screenshot 4](images/rice4.png)
+![Rice Screenshot 5](images/rice5.png)
+![Rice Screenshot 7](images/rice7.png)
+![Rice Screenshot 8](images/rice8.png)
+
 ## 🖥️ Overview
 
 This repository contains configuration files for:
@@ -233,3 +248,4 @@ Feel free to fork this repository and adapt the configurations to your needs. If
 - The configuration assumes a dual monitor setup (HDMI-0 and DP-0). Modify `i3/.config/i3/config` to match your monitor setup.
 - Some scripts may need executable permissions: `chmod +x ~/.dotfiles/scripts/*`
 - The configuration uses Iosevka Nerd Font. Make sure it's installed for proper icon rendering.
+- BONUS: Thanks for reading the README. Check out this plugin for rendering markdown files in NVIM: https://github.com/MeanderingProgrammer/render-markdown.nvim
