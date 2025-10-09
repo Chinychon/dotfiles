@@ -1,7 +1,6 @@
 include $HOME/.config/i3/workspaces.conf
 include $HOME/.config/i3/startup.conf
 include $HOME/.config/i3/remap.conf
-# I haven't really changed this, I downloaded it from someone else's dotfiles but I don't think it's being used
 include $HOME/.config/i3/rose-pine.conf
 
 # set monitors
@@ -26,8 +25,8 @@ tiling_drag modifier titlebar
 focus_follows_mouse yes 
 
 # add gaps
-gaps inner 10
-gaps top 37
+gaps inner 9
+gaps top 40
 # workspace 1 gaps left 400
 
 # floating windows

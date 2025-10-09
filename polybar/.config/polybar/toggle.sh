@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 
 CONFIG_FILE="$HOME/.config/polybar/config.ini"
-GAPS_TOP_WITH_POLYBAR=37
+GAPS_TOP_WITH_POLYBAR=40
 GAPS_TOP_WITHOUT_POLYBAR=0
 
 # Get first available bar name

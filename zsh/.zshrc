@@ -113,6 +113,8 @@ alias ls='eza'
 alias ll='eza -l'
 alias lt='eza -T -L3'
 alias rm='trash-put'
+alias dtop='docker run -v /var/run/docker.sock:/var/run/docker.sock -it amir20/dtop'
+alias cd='z'
 
 # ===== SHELL OPTIONS =====
 
